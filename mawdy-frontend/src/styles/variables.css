@@ -1,0 +1,267 @@
+
+:root {
+  /* =========================================
+     1. IDENTITÉ VISUELLE MAWDY
+     ========================================= */
+
+  --color-primary: #D3122A;
+  --color-primary-hover: #B80E24;
+  --color-primary-light: #FEECEE;
+  --color-primary-border: #FCA5A5;
+  --color-primary-dark: #970D20;
+  --color-primary-soft: #FFF5F6;
+
+  /* =========================================
+     2. FONDS ET SURFACES
+     ========================================= */
+
+  --color-bg-body: #F7F8FA;
+  --color-bg-secondary: #F1F3F6;
+  --color-bg-tertiary: #E9EDF2;
+
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F8FAFC;
+  --color-surface-active: #F1F5F9;
+  --color-surface-elevated: #FFFFFF;
+
+  /* =========================================
+     3. TYPOGRAPHIE ET TEXTES
+     ========================================= */
+
+  --color-text-main: #172033;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748B;
+  --color-text-light: #94A3B8;
+  --color-text-inverse: #FFFFFF;
+
+  --color-heading: #111827;
+  --color-link: #D3122A;
+  --color-link-hover: #B80E24;
+
+  /* =========================================
+     4. BORDURES ET SÉPARATEURS
+     ========================================= */
+
+  --color-border: #E2E8F0;
+  --color-border-hover: #CBD5E1;
+  --color-border-light: #F1F5F9;
+  --color-border-strong: #94A3B8;
+
+  /* =========================================
+     5. COULEURS DES STATUTS MÉTIER
+     ========================================= */
+
+  /* Bleu : informations / transmission */
+
+  --color-blue: #2563EB;
+  --color-blue-bg: #EFF6FF;
+  --color-blue-border: #BFDBFE;
+
+  /* Orange : attente / traitement */
+
+  --color-warning: #D97706;
+  --color-warning-bg: #FEF3C7;
+  --color-warning-border: #FDE68A;
+
+  /* Violet : finance / traitement spécifique */
+
+  --color-purple: #7C3AED;
+  --color-purple-bg: #F5F3FF;
+  --color-purple-border: #DDD6FE;
+
+  /* Vert : validation / réussite */
+
+  --color-emerald: #059669;
+  --color-emerald-bg: #ECFDF5;
+  --color-emerald-border: #A7F3D0;
+
+  /* Rouge : rejet / erreur */
+
+  --color-danger: #DC2626;
+  --color-danger-bg: #FEF2F2;
+  --color-danger-border: #FECACA;
+
+  /* Cyan : information complémentaire */
+
+  --color-cyan: #0891B2;
+  --color-cyan-bg: #ECFEFF;
+  --color-cyan-border: #A5F3FC;
+
+  /* Gris : neutre / archivé */
+
+  --color-neutral: #64748B;
+  --color-neutral-bg: #F1F5F9;
+  --color-neutral-border: #E2E8F0;
+
+  /* =========================================
+     6. OMBRES
+     ========================================= */
+
+  --shadow-xs:
+          0 1px 2px rgba(15, 23, 42, 0.04);
+
+  --shadow-sm:
+          0 1px 3px rgba(15, 23, 42, 0.06),
+          0 1px 2px rgba(15, 23, 42, 0.04);
+
+  --shadow-md:
+          0 4px 10px rgba(15, 23, 42, 0.06),
+          0 2px 4px rgba(15, 23, 42, 0.03);
+
+  --shadow-lg:
+          0 10px 25px rgba(15, 23, 42, 0.08),
+          0 4px 10px rgba(15, 23, 42, 0.04);
+
+  --shadow-xl:
+          0 20px 40px rgba(15, 23, 42, 0.10);
+
+  --shadow-primary:
+          0 4px 12px rgba(211, 18, 42, 0.16);
+
+  /* =========================================
+     7. RAYONS DE COURBURE
+     ========================================= */
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-2xl: 18px;
+  --radius-pill: 9999px;
+
+  /* =========================================
+     8. TYPOGRAPHIE
+     ========================================= */
+
+  --font-family:
+          'Inter',
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.65;
+
+  /* =========================================
+     9. ESPACEMENTS
+     ========================================= */
+
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+
+  /* =========================================
+     10. DIMENSIONS DU LAYOUT
+     ========================================= */
+
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+
+  --topbar-height: 64px;
+
+  --page-max-width: 1440px;
+  --page-padding-x: 28px;
+  --page-padding-y: 28px;
+
+  /* =========================================
+     11. TRANSITIONS
+     ========================================= */
+
+  --transition-fast:
+          150ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  --transition-normal:
+          250ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  --transition-slow:
+          350ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* =========================================
+     12. COMPOSANTS
+     ========================================= */
+
+  --button-height-sm: 34px;
+  --button-height-md: 40px;
+  --button-height-lg: 46px;
+
+  --input-height: 42px;
+
+  --card-padding: 22px;
+  --card-radius: var(--radius-lg);
+
+  --table-row-height: 58px;
+
+  /* =========================================
+     13. ÉTATS INTERACTIFS
+     ========================================= */
+
+  --focus-ring:
+          0 0 0 3px rgba(211, 18, 42, 0.14);
+
+  --overlay-bg:
+          rgba(15, 23, 42, 0.45);
+
+  --disabled-opacity: 0.55;
+
+  /* =========================================
+     14. RESPONSIVE
+     ========================================= */
+
+  --breakpoint-mobile: 600px;
+  --breakpoint-tablet: 860px;
+  --breakpoint-desktop: 1024px;
+}
+
+/* =========================================
+   15. AJUSTEMENTS TABLETTE
+   ========================================= */
+
+@media (max-width: 1024px) {
+  :root {
+    --page-padding-x: 20px;
+    --page-padding-y: 22px;
+    --card-padding: 18px;
+  }
+}
+
+/* =========================================
+   16. AJUSTEMENTS MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+  :root {
+    --page-padding-x: 14px;
+    --page-padding-y: 18px;
+    --card-padding: 16px;
+
+    --font-size-2xl: 1.35rem;
+    --font-size-3xl: 1.6rem;
+  }
+}

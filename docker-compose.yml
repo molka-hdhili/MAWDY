@@ -1,0 +1,48 @@
+services:
+  backend:
+    build:
+      context: ./mawdy-backend
+      dockerfile: Dockerfile
+    container_name: mawdy-backend
+    restart: unless-stopped
+    ports:
+      - "${BACKEND_PORT:-8080}:8080"
+    environment:
+      SPRING_DATASOURCE_URL: "${SPRING_DATASOURCE_URL:-jdbc:oracle:thin:@//host.docker.internal:1521/XEPDB1}"
+      SPRING_DATASOURCE_USERNAME: "${SPRING_DATASOURCE_USERNAME:-MAWDY}"
+      SPRING_DATASOURCE_PASSWORD: "${SPRING_DATASOURCE_PASSWORD:?SPRING_DATASOURCE_PASSWORD must be set in .env}"
+      SPRING_JPA_HIBERNATE_DDL_AUTO: "none"
+      MAWDY_UPLOAD_DIR: "/app/mawdy-uploads"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - mawdy_uploads:/app/mawdy-uploads
+    healthcheck:
+      test: ["CMD-SHELL", "nc -z localhost 8080 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 25s
+    networks:
+      - mawdy-network
+
+  frontend:
+    build:
+      context: ./mawdy-frontend
+      dockerfile: Dockerfile
+    container_name: mawdy-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-3000}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - mawdy-network
+
+volumes:
+  mawdy_uploads:
+
+networks:
+  mawdy-network:
+    driver: bridge
