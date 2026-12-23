@@ -148,10 +148,3 @@ docker compose down
 
 ---
 
-## Captures d'écran
-
-> *Ajoutez vos captures d'écran dans `docs/screenshots/` et référencez-les ci-dessous.*
-
-- **Tableau de bord métier** : `![Dashboard](docs/screenshots/dashboard.png)`
-- **Détail d'une facture & workflow** : `![Dossier Details](docs/screenshots/dossier-details.png)`
-- **Journal d'audit & Historique** : `![History](docs/screenshots/history.png)`
