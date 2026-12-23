@@ -1,4 +1,4 @@
-# MAWDY — Plateforme de Gestion Électronique des Factures & Dossiers
+# MAWDY — Plateforme de Gestion Électronique des Factures 
 
 Application web full-stack de gestion électronique des factures et de suivi de workflow multi-départements (Réception, Services généraux, Juridique, Opérations, Remorquage, IT, RH, Commerce, Finance Controller, Responsable paiement et Administration).
 
